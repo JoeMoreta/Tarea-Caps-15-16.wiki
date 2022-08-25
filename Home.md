@@ -6,7 +6,7 @@
 ## **Marco Teórico:**
 ### a) Capítulo 15:
 
-
+![image](https://user-images.githubusercontent.com/105681693/186564762-8e572bf1-411b-4528-b38c-b47bd4b8c58f.png)
 
 ### b) Capítulo 16:
 
