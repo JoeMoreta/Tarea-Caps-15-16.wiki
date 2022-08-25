@@ -1,7 +1,7 @@
 # **Tarea Capítulos 15 y 16**
 ## **1.	Objetivos:**
-- 
-- 
+- Conocer los circuitos RC, su función y su diferencia en serie y paralelo.
+- Aprender sobre los circuitos RL, su función y diferencia entre serie y paralelo.
 
 ## **Marco Teórico:**
 ### a) Capítulo 15:
