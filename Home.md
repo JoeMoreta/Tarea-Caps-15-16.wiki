@@ -121,13 +121,107 @@ Solucion:
 
 ### Capítulo 16:
 
+18. Repita el problema 17 para el circuito de adelanto para encontrar el adelanto de fase en la figura 16-62.
+
+![image](https://user-images.githubusercontent.com/105681693/186568149-abe44133-cb4b-4db4-861a-e4aa170fcc10.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568168-1087fb78-41e2-4fe4-bf36-103aab2829af.png)
+
+![image](https://user-images.githubusercontent.com/105681693/186568189-1b1c9ef6-a031-451a-beb7-fb63cf493020.png)
+
+20. Repita el problema 19 para las siguientes frecuencias: Se debe determinar la impedancia expresada en forma polar.
+
+![image](https://user-images.githubusercontent.com/105681693/186568198-adf7fd8c-319c-456e-bbcf-c6ca323e1b48.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568224-e9c803e5-d08e-4d44-9e98-5363b2892fd8.png)
+
+![image](https://user-images.githubusercontent.com/105681693/186568236-cb427679-8994-469d-94f4-8794fed0b93a.png)
+
+![image](https://user-images.githubusercontent.com/105681693/186568256-720933a8-b58c-4791-9ac4-619fff692c16.png)
+
+22. Encuentre la corriente total y cada corriente de rama en la figura 16-64.
+
+![image](https://user-images.githubusercontent.com/105681693/186568265-5f2f765f-5354-4ff0-8980-ed720205eea0.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568287-4dc58ea3-d2a5-4800-8513-87c11f014017.png)
+
+24. Repita el problema 23 para R =56Ω y L =330 µH.
+
+--Se debe determinar: a) Z, b) IR, c)IL, d)ITotal, e) Angulo theta.
+
+![image](https://user-images.githubusercontent.com/105681693/186568306-026ee9b1-a17c-49fd-be4b-d0b97ff83bd8.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568334-b432a1c4-eb4d-4cde-8943-87587bf23e1a.png)
+
+![image](https://user-images.githubusercontent.com/105681693/186568362-08a86f4e-499d-45fb-8117-08d84e374380.png)
+
+26. Determine la magnitud y el ángulo de fase de la corriente total que aparece en la figura 16-67.
+
+![image](https://user-images.githubusercontent.com/105681693/186568395-fabb8187-0d20-4c1a-a16e-2809e05a2fbb.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568414-65def321-19e0-4d19-9689-9ec0bed30f35.png)
+
+28. ¿Es el circuito de la figura 16-68 predominantemente resistivo o predominantemente inductivo?
+
+![image](https://user-images.githubusercontent.com/105681693/186568433-d74a83e3-cba1-4e4b-b8fd-6f2f6b5da0c8.png)
+
+
+Solucion:
+
+-Es predominantemente inductivo puesto que, para que sea predominante resistivo, debe presentarse una sola resistencia, y en este caso presenta tres resistencias conectadas. En este tipo de circuito, la corriente está por detrás del voltaje en un ángulo de 90 grados.
+
+30. Para el circuito de la figura 16-69, determine lo siguiente:
+
+![image](https://user-images.githubusercontent.com/105681693/186568507-a5ffd9ea-3fd0-4562-89d5-a215bd9c810d.png)
+
+![image](https://user-images.githubusercontent.com/105681693/186568515-f1a0efc0-ddc1-4c2d-8277-6288e5f0f79d.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568523-a90c6002-eb98-41eb-b172-902825df5e8c.png)
+
+![image](https://user-images.githubusercontent.com/105681693/186568533-e5ca2a8c-14ec-4e39-b108-5723b8c4671f.png)
+
+36. En cierto circuito RL, la potencia verdadera es de 100 mW, y la potencia reactiva de 340 mVAR. ¿Cuál es la potencia aparente?
+
+-La potencia aparente se calcula mediante la corriente al cuadrado por la impedancia, así que se debe primero obtener los valores de las resistencias y el voltaje de la fuente para poder corroborar los valores dados y obtener la potencia.
+
+38. ¿Cuál es el factor de potencia en la figura 16-64?
+
+![image](https://user-images.githubusercontent.com/105681693/186568615-642b3a44-b148-4a25-99a8-42d43f23479e.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568633-c2755933-f39f-44b6-beda-b164e8f77215.png)
+
+42. Con el mismo procedimiento del problema 41, trace la curva de respuesta para la figura 16-62.
+
+![image](https://user-images.githubusercontent.com/105681693/186568652-dcb4f0cb-63a4-4fa6-9c94-19e66830a8ac.png)
+
+Solucion:
+
+![image](https://user-images.githubusercontent.com/105681693/186568675-26e62ffd-0734-403e-a3ed-580d78d97b00.png)
+
+![image](https://user-images.githubusercontent.com/105681693/186568683-9971f109-fd18-4051-a72a-497c902a9eba.png)
+
 ## Conclusiones:
-- 
-- 
+- Cuando aplicamos un voltaje en un circuito RC en serie, la corriente y todas las caídas de voltaje también son ondas seno.
+
+- Los circuitos de RL tienen una resistencia y una capacitancia, se presentan en circuitos básicos mediante el análisis de los números complejos y la aplicación de potencia y varias formulas que sirven para determinar los valores que se necesitan en los problemas.
 
 ## Recomendaciones:
-- 
-
+- Realizar ejercicios que tengan circuitos con RL & RC, ya sea en serie o paralelo.
+- Consultar más sobre las ondas seno & su importancia en la electrónica moderna.
 
 ## Bibliografía:
 
